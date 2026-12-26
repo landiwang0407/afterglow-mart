@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 310">
+<defs>
+ <linearGradient id="h" x2="0" y2="1">
+ <stop stop-color="#11223d" stop-opacity="0"/><stop offset=".55" stop-color="#50628a"/><stop offset=".82" stop-color="#d88978"/><stop offset="1" stop-color="#192941"/>
+ </linearGradient>
+ <linearGradient id="l" x2="0" y2="1"><stop stop-color="#ffe6a1"/><stop offset="1" stop-color="#db6939"/></linearGradient>
+ <linearGradient id="veil"><stop stop-color="white" stop-opacity="0"/><stop offset=".19" stop-color="white"/><stop offset=".81" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+ <mask id="clip"><path fill="url(#veil)" d="M0 0h920v310H0z"/></mask>
+ <pattern id="s" width="21" height="13" patternUnits="userSpaceOnUse"><path fill="#efb46a" d="M1 0h7v7H1z"/><path fill="#442732" d="M11 0h4v7h-4zM0 8h21v2H0z"/></pattern>
+ <pattern id="w" width="112" height="28" patternUnits="userSpaceOnUse"><path fill="#dba571" d="M11 7h5v8h-5zM40 4h9v10h-9zM55 4h5v10h-5z"/></pattern>
+ <g id="pole" fill="#0b172a"><path d="M0 0h5v176H0zM-24 6h49v3h-49zM-17 19h43v2h-43zM-15 32h12v19h-12zM8 32h11v19H8zM-18 2h3v6h-3zM18 2h3v6h-3z"/></g>
+</defs>
+<g mask="url(#clip)">
+<path fill="url(#h)" d="M0 0h920v234H0z"/>
+<path fill="#a1aec9" opacity=".19" d="M0 122l373-20-249 24zm442-54 386-24-121 14zm97 42 381-23v18l-282 7z"/>
+<circle cx="555" cy="119" r="40" fill="url(#l)"/>
+<path fill="#313e61" d="M0 185l223-26 112-31 83-34 32-2 87 40 116 34 267 12v81H0z"/>
+<path fill="#b2b2c4" d="M342 127l76-33 32-2 76 36-49-13 7 10-30-20-6 18-8-24-11 19-2-10-27 24 11-25-32 20 6-11z"/>
+<path fill="#213454" d="M0 172l148-22 207 43 192-37 84 20 108-35 181 46v58H0z"/>
+<path id="city" fill="#152039" d="M0 143h83v29h50v-10h48v18h38v-31h48v45h44v-19h47v58h206v-39h75v-40h50v17h42v-43h47v50h142v66H0z"/>
+<use href="#city" fill="url(#w)"/>
+<path opacity=".65" fill="url(#w)" d="M0 177h292v58H0zm651 11h269v36H651z"/>
+<path fill="#0b1626" d="M0 231h920v79H0zM308 154h304v81H308zM362 139h46v15h-46zM414 139h46v15h-46z"/>
+<path fill="#ffd490" d="M316 180h288v50H316z"/>
+<path fill="url(#s)" d="M318 196h127v31H318zM489 194h110v33H489z"/>
+<path fill="#352a32" d="M337 180h4v51h-4zM384 180h4v51h-4zM426 180h5v51h-5zM451 180h4v51h-4zM475 180h4v51h-4zM502 180h5v51h-5zM548 180h4v51h-4zM580 180h4v51h-4z"/>
+<path fill="#fc7141" d="M306 155h308v20H306z"/><path fill="#fff4cd" d="M306 158h308v13H306z"/><path fill="#30a49f" d="M306 171h308v4H306z"/>
+<text x="460" y="169" text-anchor="middle" fill="#12233a" font-family="sans-serif" font-weight="bold" font-size="12" letter-spacing="3">微光マート</text>
+<path fill="#de452f" d="M287 191h31v45h-31z"/><path fill="#fff0ce" d="M290 194h25v15h-25zM296 227h17v3h-17z"/>
+<path fill="#35737e" d="M0 239h920v2H0zm80 29h146v2H80zm578-9h205v2H658zM304 297h222v2H304z"/>
+<path opacity=".72" fill="#df8750" d="M282 246h339v2H282zm40 5h114v3H322zm125 2h119v2H447zm-148 5h120v2H299zm170 5h134v2H469zm-40 9h153v1H429zm-72-5h71v2h-71zm-40 13h206v1H317zm26 8h97v1h-97z"/>
+<path fill="#ffd6a0" d="M303 244h301v2H303zm60 10h53v1h-53zm72 5h56v2h-56zm-3 8h34v1h-34z"/>
+<use href="#pole" x="233" y="70"/><use href="#pole" transform="translate(701 94) scale(.82)"/>
+<path fill="none" stroke="#09152a" stroke-width="1.4" d="M0 29Q115 103 235 76Q491 165 703 100Q814 72 920 0M0 53Q125 124 235 91Q409 156 703 111L920 47M0 58Q185 127 235 86Q553 164 703 108L920 18"/>
+</g></svg>
