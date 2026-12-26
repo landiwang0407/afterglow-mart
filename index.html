@@ -6,8 +6,9 @@
   <meta name="theme-color" content="#091229"/>
   <link rel="icon" href="./dusk.svg">
   <title>微光便利店 · Afterglow Mart</title>
-  <script type="module" crossorigin src="./assets/index-D0ai5Hr6.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BpUyBs4x.css">
+  <script type="module" crossorigin src="./assets/index-BCPJ7u0d.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-DqFs7D6G.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-D1l-bPZd.css">
 </head>
 <body>
   <div class="vignette"></div>
@@ -43,6 +44,24 @@
       <button id="help" title="操作说明" aria-label="操作说明"><svg><use href="#question"/></svg></button>
     </header>
     <div class="reticle"></div>
+    <button id="umbrella" hidden>借透明伞</button><button id="lift" hidden>乘升降台上楼</button>
+    <div id="terrace" hidden><button id="starry">雨歇星空</button><button id="scope">望远镜</button><button id="roofClean">净屏</button><button id="street">下楼</button></div>
+    <button id="arcade"  hidden>皇子娃娃机</button>
+    <div id="crane" hidden>
+      <output id="craneText" aria-live="polite"></output>
+      <section><button data-axis="ArrowLeft">←</button><button data-axis="ArrowUp">↑</button><button data-axis="ArrowDown">↓</button><button data-axis="ArrowRight">→</button>
+      <button id="grab">抓取</button><button id="arcadeClean">净屏</button><button id="stopCrane">离开</button></section>
+    </div>
+    <button id="buddy"  hidden>皇子</button>
+    <section id="companion" hidden>
+      <small id="bond"></small>
+      <button id="pet">摸摸头</button><button id="feed">喂胡萝卜</button>
+      <button id="follow">跟我走</button><button id="home">回小屋</button>
+      <button id="photo">合影</button><button id="inside">看看小屋</button>
+      <button id="withMe">一起坐到窗边</button>
+      <a href="./studio.html" target="_blank" rel="noopener">360° 肖像馆 ↗</a>
+    </section>
+    <div id="film" hidden><button id="stroke">摸摸头</button><button id="lantern">小灯</button><button id="drawer">抽屉</button><button id="photoAuto">运镜</button><button id="plain">净屏</button><button id="capture">拍照</button><button id="leave">返回</button></div>
     <button id="basket">购物篮 0</button>
     <div id="rest" hidden><button id="serve" hidden></button><button id="stand">起身</button></div>
     <button id="interact"  hidden></button>
