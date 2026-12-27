@@ -14,9 +14,8 @@
 <path fill="url(#h)" d="M0 0h920v234H0z"/>
 <path fill="#a1aec9" opacity=".19" d="M0 122l373-20-249 24zm442-54 386-24-121 14zm97 42 381-23v18l-282 7z"/>
 <circle cx="555" cy="119" r="40" fill="url(#l)"/>
-<path fill="#313e61" d="M0 185l223-26 112-31 83-34 32-2 87 40 116 34 267 12v81H0z"/>
-<path fill="#b2b2c4" d="M342 127l76-33 32-2 76 36-49-13 7 10-30-20-6 18-8-24-11 19-2-10-27 24 11-25-32 20 6-11z"/>
-<path fill="#213454" d="M0 172l148-22 207 43 192-37 84 20 108-35 181 46v58H0z"/>
+<path fill="#273650" d="M0 177H85V99h38V73h46v85h60V92h65v61h63V89h22V36h41v46h28v64h16V55h55v46h67V70h33v68h38V86h46v68h144V95h65v115H0z"/>
+<path fill="url(#w)" opacity=".75" d="M126 82h39v77h-39zm109 14h49v63h-49zm150-51h32v93h-32zm82 16h47v80h-47zm124 16h25v60h-25zm70 17h40v51h-40z"/>
 <path id="city" fill="#152039" d="M0 143h83v29h50v-10h48v18h38v-31h48v45h44v-19h47v58h206v-39h75v-40h50v17h42v-43h47v50h142v66H0z"/>
 <use href="#city" fill="url(#w)"/>
 <path opacity=".65" fill="url(#w)" d="M0 177h292v58H0zm651 11h269v36H651z"/>
@@ -24,8 +23,8 @@
 <path fill="#ffd490" d="M316 180h288v50H316z"/>
 <path fill="url(#s)" d="M318 196h127v31H318zM489 194h110v33H489z"/>
 <path fill="#352a32" d="M337 180h4v51h-4zM384 180h4v51h-4zM426 180h5v51h-5zM451 180h4v51h-4zM475 180h4v51h-4zM502 180h5v51h-5zM548 180h4v51h-4zM580 180h4v51h-4z"/>
-<path fill="#fc7141" d="M306 155h308v20H306z"/><path fill="#fff4cd" d="M306 158h308v13H306z"/><path fill="#30a49f" d="M306 171h308v4H306z"/>
-<text x="460" y="169" text-anchor="middle" fill="#12233a" font-family="sans-serif" font-weight="bold" font-size="12" letter-spacing="3">微光マート</text>
+<path fill="#ae582c" d="M306 155h308v20H306z"/><path fill="#fff4cd" d="M306 158h308v13H306z"/><path fill="#0f574c" d="M306 171h308v4H306z"/>
+<text x="460" y="169" text-anchor="middle" fill="#12233a" font-family="sans-serif" font-weight="bold" font-size="12" letter-spacing="3">微光便利店</text>
 <path fill="#de452f" d="M287 191h31v45h-31z"/><path fill="#fff0ce" d="M290 194h25v15h-25zM296 227h17v3h-17z"/>
 <path fill="#35737e" d="M0 239h920v2H0zm80 29h146v2H80zm578-9h205v2H658zM304 297h222v2H304z"/>
 <path opacity=".72" fill="#df8750" d="M282 246h339v2H282zm40 5h114v3H322zm125 2h119v2H447zm-148 5h120v2H299zm170 5h134v2H469zm-40 9h153v1H429zm-72-5h71v2h-71zm-40 13h206v1H317zm26 8h97v1h-97z"/>
