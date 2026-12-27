@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
   <meta name="theme-color" content="#091229"/>
   <link rel="icon" href="./dusk.svg">
-  <title>微光便利店 · 云栖里 | Afterglow Mart R04</title>
-  <script type="module" crossorigin src="./assets/index-BtsYIjHO.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-B2gHui2A.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BS0x4gst.css">
+  <title>微光便利店 · 云栖里 | Afterglow Mart R05</title>
+  <script type="module" crossorigin src="./assets/index-D5GVL1RJ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-JIW0wOlw.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CBGBk_pK.css">
 </head>
 <body>
   <div class="vignette"></div>
@@ -38,9 +38,9 @@
   <div id="ui" hidden>
     <header>
       <div class="brand"><img src="./dusk.svg" width="42" alt=""><div>微光便利店<small>AFTERGLOW MART</small></div></div>
-      <div class="weather"><svg><use href="#cloud"/></svg>23:47<span>细雨</span></div>
+      <div class="weather"><svg><use href="#cloud"/></svg><time id="clockText">23:47</time><span id="skyText">夏 · 细雨</span></div>
       <button id="audio" title="环境音 M" aria-label="环境音" aria-pressed="false"><svg><use href="#mute"/></svg></button>
-      <button id="quality" aria-label="画质与声音" title="画质与声音 Q"><svg><use href="#tune"/></svg></button>
+      <button id="quality" aria-label="世界设置、画质与声音" title="画质与声音 Q"><svg><use href="#tune"/></svg></button>
       <button id="help" title="操作说明" aria-label="操作说明"><svg><use href="#question"/></svg></button>
     </header>
     <div class="reticle"></div>
@@ -84,7 +84,21 @@
   <dialog id="settings">
     <button class="close" aria-label="关闭设置"><svg><use href="#close"/></svg></button>
     <small>AFTERGLOW　 /　SETTINGS</small>
-    <h2>画质与声音</h2>
+    <h2>云栖里 · 世界设置</h2>
+    <div class="climate">
+      <label>时间<select id="clockMode"><option value="classic">经典雨夜</option><option value="manual">自由摄影</option><option value="cycle">动态昼夜</option><option value="local">本地时间</option></select></label>
+      <label for="hour"><output id="hourLabel">23:47</output><input id="hour" type="range" min="0" max="1439" step="1" value="1427"></label>
+      <div id="speedRow" hidden><select id="rate" aria-label="流速"><option value="30">30 倍</option><option value="120" selected>120 倍</option><option value="720">720 倍</option><option value="1800">1800 倍</option></select><button id="pauseClock">暂停</button></div>
+      <div><select id="season" aria-label="季节"></select><select id="weather" aria-label="天气"></select></div>
+      <p id="clockNote"></p>
+    </div>
+    <details id="postcards"><summary>季节取景与本机相册　<span id="count"></span></summary>
+      <div id="seasonShots"></div>
+      <button id="snap" class="primary">拍下当前画面</button>
+      <p>点照片下载。最多保存 8 张，仅在本机当前浏览器可见。</p>
+      <div id="shelf"></div>
+    </details>
+    <small>画质与声音</small>
     <div id="modes" role="group" aria-label="画质"></div>
     <p id="readout"></p>
     <p>自动模式按实际帧率调节。手动档位会保存在此浏览器，极致模式耗电较高。</p>
