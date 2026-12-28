@@ -5,10 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
   <meta name="theme-color" content="#091229"/>
   <link rel="icon" href="./dusk.svg">
-  <title>微光便利店 · 云栖里 | Afterglow Mart R05</title>
-  <script type="module" crossorigin src="./assets/index-D5GVL1RJ.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-JIW0wOlw.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CBGBk_pK.css">
+  <title>微光便利店 · 云栖里 | Afterglow Mart R06</title>
+  <script type="module" crossorigin src="./assets/index-CqrIVViJ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-Fj829Vnc.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CndFCUQo.css">
+<script>
+if(window.DecompressionStream){
+ window.arrival={name:'../assets/arrival-57314992f668.bin',bytes:749810};
+ const link=document.createElement('link');
+ link.rel='preload';link.as='fetch';link.crossOrigin='anonymous';link.href='./assets/arrival-57314992f668.bin';document.head.append(link)
+}
+</script>
+<link rel="preload" href="./packs/labels.b7a52d50b822.webp" as="fetch" crossorigin>
+<link rel="preload" href="./packs/extra.ee94ee292261.webp" as="fetch" crossorigin>
 </head>
 <body>
   <div class="vignette"></div>
@@ -19,9 +28,10 @@
       <span class="roman">AFTERGLOW MART</span>
       <div class="print"><img src="./yunqi.svg" alt="雨中的梧桐路与屋檐下的灯光"></div>
       <div class="loading">
-        <div class="caption"><span>云栖里　 /　23:47</span><span>细雨</span></div>
-        <progress id="meter" aria-label="核心资源下载进度" max="100"></progress>
-        <div class="phase"><span id="phase" role="status">正在载入引擎</span><span id="percent">···</span></div>
+        <div class="caption"><span>云栖里　·　23:47</span><span>细雨　/　夜班</span></div>
+        <progress id="meter" aria-label="场景整体准备进度" max="100"></progress>
+        <div class="phase"><span id="phase" role="status">正在连接微光街区</span><span id="percent">连接中</span></div>
+        <p class="welcome">雨还在下，进来暖暖手吧。</p>
         <button id="enter" hidden disabled>进入便利店　♪</button>
         <button id="silent" hidden>静音进入</button>
         <button id="retry" hidden onclick="location.reload()">重新加载</button>
@@ -35,6 +45,8 @@
       document.getElementById('retry').hidden = false
     }, 25000)
   </script>
+  <output id="passage" hidden role="status">正在点亮街区</output>
+  <output id="stats" hidden></output>
   <div id="ui" hidden>
     <header>
       <div class="brand"><img src="./dusk.svg" width="42" alt=""><div>微光便利店<small>AFTERGLOW MART</small></div></div>
@@ -98,6 +110,7 @@
       <p>点照片下载。最多保存 8 张，仅在本机当前浏览器可见。</p>
       <div id="shelf"></div>
     </details>
+    <div class="motion"><label><input type="checkbox" id="steady"> 舒缓漫游</label><label><input type="checkbox" id="diagnostics"> 帧率与镜头</label></div>
     <small>画质与声音</small>
     <div id="modes" role="group" aria-label="画质"></div>
     <p id="readout"></p>
